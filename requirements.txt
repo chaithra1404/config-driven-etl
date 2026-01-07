@@ -1,0 +1,19 @@
+pandas>=1.5
+pytest>=7.0
+pandas
+Used for:
+
+reading CSV (read_csv)
+
+transforming data
+
+saving output CSV
+
+pytest
+Used for:
+
+testing extract
+
+testing transform
+
+testing load

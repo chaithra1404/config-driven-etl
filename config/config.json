@@ -1,0 +1,12 @@
+{
+  "keep_columns": ["id", "name", "amount"],
+  "rename_columns": {
+    "name": "customer_name"
+  },
+  "filters": {
+    "amount": {
+      "operator": ">",
+      "value": 1000
+    }
+  }
+}
